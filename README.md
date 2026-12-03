@@ -14,3 +14,4 @@ Aplicación web desarrollada como proyecto académico para el despliegue de solu
 * Permisos de hardware para la cámara web (únicamente en el modo en vivo).
 
 ## enlace de ejecucion del programa
+URL: https://ricardoctorres.github.io/Imagenesdet/
